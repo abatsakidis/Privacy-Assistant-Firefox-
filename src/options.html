@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Assistant — Options</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="panel">
+<header>
+<img src="../icons/icon-48.png" alt="icon" style="height:24px;margin-right:6px;vertical-align:middle">
+<h1>Options</h1>
+</header>
+
+
+<section>
+<label>Tracker hints (comma separated)</label>
+<textarea id="hints" style="width:100%;height:140px;background:transparent;color:var(--accent);border-radius:6px;padding:8px"></textarea>
+</section>
+
+
+<section style="margin-top:8px;display:flex;gap:8px">
+<button id="save">Save</button>
+<button id="reset">Reset to defaults</button>
+</section>
+
+
+<section style="margin-top:12px">
+<h3>Blocked counts (per host)</h3>
+<pre id="counts" style="height:120px;overflow:auto;background:#00000010;padding:8px;border-radius:6px"></pre>
+</section>
+</div>
+<script src="options.js"></script>
+</body>
+</html>

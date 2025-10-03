@@ -1,0 +1,40 @@
+{
+"manifest_version": 2,
+"name": "Privacy Assistant — H4CK Edition",
+"description": "Lightweight privacy assistant: per-site privacy rules, tracker heuristics, secure local settings, cookie cleaning. Dark hacking UI.",
+"version": "1.0.1",
+"icons": {
+"48": "icons/icon-48.png",
+"128": "icons/icon-128.png"
+},
+"browser_action": {
+"default_popup": "src/popup.html",
+"default_icon": {
+"48": "icons/icon-48.png"
+}
+},
+"options_ui": {
+"page": "src/options.html",
+"open_in_tab": true
+},
+"background": {
+"scripts": ["src/background.js"],
+"persistent": true
+},
+"permissions": [
+"storage",
+"tabs",
+"cookies",
+"activeTab",
+"webRequest",
+"webRequestBlocking",
+"<all_urls>"
+],
+"content_scripts": [
+{
+"matches": ["<all_urls>"],
+"js": ["src/content_script.js"],
+"run_at": "document_start"
+}
+]
+}

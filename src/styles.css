@@ -1,0 +1,26 @@
+:root{
+--bg:#0a0a0a;
+--panel:#111418;
+--accent:#00ff9f;
+--muted:#8899aa;
+--danger:#ff3366;
+}
+
+
+*{box-sizing:border-box;font-family: "Fira Code", monospace, ui-sans-serif, system-ui, 'Segoe UI', Roboto, Arial}
+body{margin:0;background:var(--bg);color:var(--accent);}
+.panel{width:360px;padding:14px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,0.9);background:var(--panel);}
+header{display:flex;align-items:center;gap:6px}
+header h1{margin:0;font-size:18px;letter-spacing:1px;color:var(--accent)}
+.status{margin-top:12px;padding:10px;background:#0d0d0d;border-radius:8px;font-size:13px;color:var(--muted)}
+.controls{display:flex;gap:8px;margin-top:12px}
+.controls button{flex:1;padding:8px;border-radius:8px;border:1px solid #222;background:#000;color:var(--accent);cursor:pointer;transition:0.2s}
+.controls button:hover{background:#111}
+.controls button:active{transform:translateY(1px)}
+.log{margin-top:12px;background:#000000;padding:8px;border-radius:6px;height:120px;overflow:auto}
+#log-output{font-family:monospace;font-size:12px;color:var(--accent);margin:0;white-space:pre-wrap}
+footer{text-align:right;margin-top:8px;color:var(--muted);font-size:11px}
+
+
+/* hacking style accents */
+.panel::after{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);margin-top:12px}
