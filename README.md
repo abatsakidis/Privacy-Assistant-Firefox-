@@ -18,6 +18,11 @@ A lightweight Firefox WebExtension adding small privacy tools: per-site rules to
 - This is an early prototype. The tracker heuristics are string‑based hints; tune them in Options.
 - For robust blocking you would normally use declarativeNetRequest or the browser's built‑in content blocking APIs, but this extension focuses on local heuristics and per-site controls.
 
+## Screenshots
+
+![App Screenshot](screenshot/screen.jpg)
+
+![App Screenshot](screenshot/screen02.jpg)
 
 ## License
 MIT
